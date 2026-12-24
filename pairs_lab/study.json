@@ -1,0 +1,42 @@
+{
+  "prices": "synthetic.csv",
+  "membership": "universe.csv",
+  "cohort": "Synthetic demo only. No historical market data.",
+  "selectors": [
+    "correlation",
+    "eg",
+    "joint",
+    "jaccard",
+    "esabo"
+  ],
+  "baseline": "jaccard",
+  "market": "MARKET",
+  "sector_etfs": [],
+  "settings": {
+    "formation": 126,
+    "rebalance": 42,
+    "same_sector": true,
+    "max_pairs": 4,
+    "max_per_sector": 1,
+    "hedge": "ols",
+    "signal": "zscore",
+    "lookback": 60,
+    "entry": 2.0,
+    "exit": 0.5,
+    "stop": 4.0,
+    "max_hold": 20,
+    "sizing": "equal",
+    "gross_target": 1.0,
+    "pair_cap": 0.2,
+    "gross_stop": 1.2,
+    "capital": 100000,
+    "fee_bps": 1.0,
+    "slip_bps": 4.0,
+    "borrow_bps": 100.0,
+    "funding_bps": 500.0,
+    "end": "2022-06-15",
+    "block": 21,
+    "bootstrap_draws": 2000,
+    "seed": 8163
+  }
+}

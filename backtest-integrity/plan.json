@@ -1,0 +1,21 @@
+{
+  "embargo": 2,
+  "folds": [
+    {
+      "trainStart": 0,
+      "trainEnd": 70,
+      "labelEnd": 75,
+      "fitAt": 76,
+      "testStart": 78,
+      "testEnd": 98
+    }
+  ],
+  "planned": ["a", "b"],
+  "chosen": "a",
+  "lockedAt": 99,
+  "holdoutStart": 100,
+  "trials": [
+    { "id": "a", "lastUsed": 98, "p": 0.03 },
+    { "id": "b", "lastUsed": 98, "p": 0.04 }
+  ]
+}

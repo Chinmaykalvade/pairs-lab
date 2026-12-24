@@ -1,0 +1,10 @@
+runs/
+data/
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.csv
+!pairs_lab/synthetic.csv
+!pairs_lab/universe.csv
+*.evaluation.json

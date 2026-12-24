@@ -1,0 +1,145 @@
+[
+  {
+    "event": {
+      "type": "start",
+      "cash": "100000",
+      "latencyNs": "5",
+      "maxAgeNs": "100",
+      "fee": "1"
+    }
+  },
+  {
+    "event": {
+      "type": "quote",
+      "t": "1700000000000000000",
+      "symbol": "X",
+      "bid": 99,
+      "ask": 101,
+      "bidQty": 8,
+      "askQty": 5
+    },
+    "seq": "1"
+  },
+  {
+    "event": {
+      "type": "order",
+      "t": "1700000000000000001",
+      "id": "b",
+      "symbol": "X",
+      "side": "buy",
+      "qty": 5,
+      "limit": 101,
+      "dataNs": "1700000000000000000"
+    },
+    "inputs": [
+      {
+        "name": "X",
+        "observed": "1700000000000000000",
+        "available": "1700000000000000000"
+      }
+    ],
+    "membership": {
+      "symbol": "X",
+      "known": "0",
+      "from": "0",
+      "until": "1800000000000000000"
+    }
+  },
+  {
+    "event": {
+      "type": "fill",
+      "t": "1700000000000000006",
+      "id": "b",
+      "qty": 2,
+      "price": 101,
+      "fee": "2"
+    },
+    "mode": "aggressive",
+    "impact": "0"
+  },
+  {
+    "event": {
+      "type": "account",
+      "t": "1700000000000000006"
+    },
+    "borrow": "0",
+    "financing": "0"
+  },
+  {
+    "event": {
+      "type": "fill",
+      "t": "1700000000000000007",
+      "id": "b",
+      "qty": 3,
+      "price": 101,
+      "fee": "3"
+    },
+    "mode": "aggressive",
+    "impact": "0"
+  },
+  {
+    "event": {
+      "type": "account",
+      "t": "1700000000000000007"
+    },
+    "borrow": "0",
+    "financing": "0"
+  },
+  {
+    "event": {
+      "type": "quote",
+      "t": "1700000000000000008",
+      "symbol": "X",
+      "bid": 104,
+      "ask": 105,
+      "bidQty": 10,
+      "askQty": 3
+    },
+    "seq": "7"
+  },
+  {
+    "event": {
+      "type": "order",
+      "t": "1700000000000000009",
+      "id": "s",
+      "symbol": "X",
+      "side": "sell",
+      "qty": 5,
+      "limit": 103,
+      "dataNs": "1700000000000000008"
+    },
+    "inputs": [
+      {
+        "name": "X",
+        "observed": "1700000000000000008",
+        "available": "1700000000000000008"
+      }
+    ],
+    "membership": {
+      "symbol": "X",
+      "known": "0",
+      "from": "0",
+      "until": "1800000000000000000"
+    }
+  },
+  {
+    "event": {
+      "type": "fill",
+      "t": "1700000000000000014",
+      "id": "s",
+      "qty": 5,
+      "price": 104,
+      "fee": "5"
+    },
+    "mode": "aggressive",
+    "impact": "0"
+  },
+  {
+    "event": {
+      "type": "account",
+      "t": "1700000000000000014"
+    },
+    "borrow": "0",
+    "financing": "0"
+  }
+]

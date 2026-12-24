@@ -1,0 +1,11 @@
+{"type":"start","cash":"100000","latencyNs":"5","maxAgeNs":"100","fee":"1"}
+{"type":"quote","t":"1700000000000000000","symbol":"X","bid":99,"ask":101,"bidQty":8,"askQty":5}
+{"type":"order","t":"1700000000000000001","id":"b","symbol":"X","side":"buy","qty":5,"limit":101,"dataNs":"1700000000000000000"}
+{"type":"fill","t":"1700000000000000006","id":"b","qty":2,"price":101,"fee":"2"}
+{"type":"account","t":"1700000000000000006","cash":"99796","nav":"99994","positions":{"X":2}}
+{"type":"fill","t":"1700000000000000007","id":"b","qty":3,"price":101,"fee":"3"}
+{"type":"account","t":"1700000000000000007","cash":"99490","nav":"99985","positions":{"X":5}}
+{"type":"quote","t":"1700000000000000008","symbol":"X","bid":104,"ask":105,"bidQty":10,"askQty":3}
+{"type":"order","t":"1700000000000000009","id":"s","symbol":"X","side":"sell","qty":5,"limit":103,"dataNs":"1700000000000000008"}
+{"type":"fill","t":"1700000000000000014","id":"s","qty":5,"price":104,"fee":"5"}
+{"type":"account","t":"1700000000000000014","cash":"100005","nav":"100005","positions":{}}

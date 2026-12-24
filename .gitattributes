@@ -1,0 +1,3 @@
+* text=auto eol=lf
+pairs_lab/synthetic.csv linguist-generated=true
+backtest-integrity/** linguist-vendored=true
